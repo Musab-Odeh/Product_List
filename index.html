@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <title>Frontend Mentor | Product list with cart</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <div class="page-container">
+    <main class="storefront" aria-labelledby="page-heading">
+      <section class="products-section">
+        <h1 id="page-heading" class="page-title">Desserts</h1>
+        <div id="product-grid" class="product-grid" role="list"></div>
+      </section>
+
+      <aside class="cart-panel" aria-labelledby="cart-heading">
+        <h2 id="cart-heading" class="cart-title">Your Cart (<span id="cart-count">0</span>)</h2>
+        <div id="cart-content" class="cart-content" aria-live="polite"></div>
+      </aside>
+    </main>
+
+    <footer class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener noreferrer">Frontend Mentor</a>.
+      Coded by <a href="#">Musab Odeh</a>.
+    </footer>
+  </div>
+
+  <!-- Order Confirmation Modal -->
+  <div
+    id="order-modal-backdrop"
+    class="modal-backdrop"
+    hidden
+  >
+    <div
+      id="order-modal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      aria-describedby="modal-subtitle"
+      tabindex="-1"
+    >
+      <img
+        src="./assets/images/icon-order-confirmed.svg"
+        alt=""
+        class="modal-icon"
+        width="48"
+        height="48"
+      >
+      <h2 id="modal-title" class="modal-title">Order Confirmed</h2>
+      <p id="modal-subtitle" class="modal-subtitle">We hope you enjoy your food!</p>
+
+      <div class="modal-summary">
+        <ul id="modal-items-list" class="modal-items-list"></ul>
+        <div class="modal-total-row">
+          <span>Order Total</span>
+          <strong id="modal-order-total" class="modal-total-amount">$0.00</strong>
+        </div>
+      </div>
+
+      <button type="button" id="start-new-order-btn" class="btn-primary btn-full">
+        Start New Order
+      </button>
+    </div>
+  </div>
+</body>
+</html>
